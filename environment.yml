@@ -1,0 +1,16 @@
+name: image-extraction
+channels:
+  - esri
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - arcgis=2.3
+  - pandas
+  - numpy
+  - matplotlib
+  - jupyterlab
+  - notebook
+  - ipykernel
+  - requests
+  - tqdm

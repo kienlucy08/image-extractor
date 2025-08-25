@@ -1,0 +1,56 @@
+2022-10-19 11:08:31,861 INFO 769822 
+<ipython-input-7-1cf775f51efc> <ipython-input-7-1cf775f51efc> <module> 64 
+Script Starting at 2022-10-19 11:08:31.861611
+
+2022-10-19 11:08:44,391 INFO 782352 
+<ipython-input-7-1cf775f51efc> <ipython-input-7-1cf775f51efc> <module> 77 
+Iterating through layers in Feature Layer "SSC_Structure_v1.0.zip"
+
+2022-10-19 11:10:42,743 INFO 900704 
+<ipython-input-8-e9465368f6f0> <ipython-input-8-e9465368f6f0> <module> 64 
+Script Starting at 2022-10-19 11:10:42.743721
+
+2022-10-19 11:10:52,663 INFO 910624 
+<ipython-input-8-e9465368f6f0> <ipython-input-8-e9465368f6f0> <module> 77 
+Iterating through layers in Feature Layer "service_dce51c962779402aaeb76e5321c08301"
+
+2022-10-19 11:10:54,880 INFO 912840 
+<ipython-input-8-e9465368f6f0> <ipython-input-8-e9465368f6f0> <module> 95 
+Time: 2022-10-19 11:10:54.880289
+
+2022-10-19 11:10:54,880 INFO 912841 
+<ipython-input-8-e9465368f6f0> <ipython-input-8-e9465368f6f0> <module> 96 
+Currently looping through feature attachments in layer 1 of 1: storing in folder named "0-SSCGroundv10"
+
+2022-10-19 11:10:54,884 INFO 912845 
+<ipython-input-8-e9465368f6f0> <ipython-input-8-e9465368f6f0> <module> 97 
+There are 7 features to iterate in this layer
+
+2022-10-19 11:10:55,185 INFO 913146 
+<ipython-input-8-e9465368f6f0> <ipython-input-8-e9465368f6f0> <module> 136 
+The size of the current attachment being downloaded is 0.454119MB
+
+2022-10-19 11:17:56,882 INFO 1334843 
+<ipython-input-9-e9465368f6f0> <ipython-input-9-e9465368f6f0> <module> 64 
+Script Starting at 2022-10-19 11:17:56.882790
+
+2022-10-19 11:18:06,449 INFO 1344410 
+<ipython-input-9-e9465368f6f0> <ipython-input-9-e9465368f6f0> <module> 77 
+Iterating through layers in Feature Layer "service_dce51c962779402aaeb76e5321c08301"
+
+2022-10-19 11:18:09,036 INFO 1346997 
+<ipython-input-9-e9465368f6f0> <ipython-input-9-e9465368f6f0> <module> 95 
+Time: 2022-10-19 11:18:09.036535
+
+2022-10-19 11:18:09,036 INFO 1346997 
+<ipython-input-9-e9465368f6f0> <ipython-input-9-e9465368f6f0> <module> 96 
+Currently looping through feature attachments in layer 1 of 1: storing in folder named "0-SSCGroundv10"
+
+2022-10-19 11:18:09,045 INFO 1347006 
+<ipython-input-9-e9465368f6f0> <ipython-input-9-e9465368f6f0> <module> 97 
+There are 7 features to iterate in this layer
+
+2022-10-19 11:18:09,267 INFO 1347228 
+<ipython-input-9-e9465368f6f0> <ipython-input-9-e9465368f6f0> <module> 136 
+The size of the current attachment being downloaded is 0.454119MB
+
