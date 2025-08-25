@@ -1,0 +1,24 @@
+2025-08-25 13:35:26,629 INFO 16159 
+DownloadAttachments.py DownloadAttachments <module> 64 
+Script Starting at 2025-08-25 13:35:26.629567
+
+2025-08-25 13:35:41,800 INFO 31330 
+DownloadAttachments.py DownloadAttachments <module> 77 
+Iterating through layers in Feature Layer "service_691657be313e487f8f551af10479452f"
+
+2025-08-25 13:35:43,294 INFO 32825 
+DownloadAttachments.py DownloadAttachments <module> 95 
+Time: 2025-08-25 13:35:43.294964
+
+2025-08-25 13:35:43,295 INFO 32826 
+DownloadAttachments.py DownloadAttachments <module> 96 
+Currently looping through feature attachments in layer 1 of 1: storing in folder named "0-StructureClimbInspection"
+
+2025-08-25 13:35:43,303 INFO 32834 
+DownloadAttachments.py DownloadAttachments <module> 97 
+There are 126 features to iterate in this layer
+
+2025-08-25 13:35:43,750 INFO 33280 
+DownloadAttachments.py DownloadAttachments <module> 134 
+The size of the current attachment being downloaded is 0.005638MB
+

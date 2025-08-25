@@ -6,8 +6,8 @@ import os
 portalURL = os.getenv("URL")
 username = os.getenv("USERNAME")
 password = os.getenv("PASSWORD")
-survey_item_id = "4d92cf1ff9d24b4e846f9fbc16cb59d7"
-save_path = r"C:\Users\MattEdrich\FieldSync Docs\Survey Batch Images"
+survey_item_id = "3ffcea6d83d84874b2e9105d0fa88989"
+save_path = r"'C:\ScriptDownloads'"
 keep_org_item = False
 store_csv_w_attachments = False
 

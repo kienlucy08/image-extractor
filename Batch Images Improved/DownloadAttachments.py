@@ -7,12 +7,12 @@ from arcgis.gis import GIS
 ''' ********************** SCRIPT CONFIGURATION START ********************** '''
 
 #What is the ID of the Feature Layer you want to download attachments from?
-FeatureLayerId = '092d075f4b3a40f78cf1329b20b0d5e7'
+FeatureLayerId = input('Enter a feature layer ID: ')
 
 #What are your ArcGIS Enterprise/ArcGIS Online credentials? This is case sensitive.
-PortalUserName = ''
-PortalPassword = ''
-PortalUrl = 'https://www.arcgis.com'
+PortalUserName = os.getenv("USERNAME")
+PortalPassword = os.getenv("PASSWORD")
+PortalUrl = os.getenv("URL")
 
 #Where do you want your attachments stored?
 SaveAttachmentsTo = 'C:\ScriptDownloads'
